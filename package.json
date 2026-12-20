@@ -22,7 +22,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "blobatar": "2.7.0",
     "firebase": "^13.5.0",
-    "framer-motion": "^14.14.0",
+    "framer-motion": "^15.0.3",
     "lucide-react": "^1.87.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
